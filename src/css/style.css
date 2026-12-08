@@ -3,7 +3,7 @@
   --p-color: #f8f9fa;
   --s-color: #ffe066;
   --t-color: #0cb7f2;
-  --q-color: #fa3939;
+  --q-color: #3E6FA3;
   --f-color: #212529;
 }
 
@@ -15,10 +15,11 @@ body {
 }
 
 .titulo {
-  font-family: "Chewy", sans-serif;
+  font-family: "Quicksand", sans-serif;
   color: var(--q-color);
   text-align: center;
   font-size: xx-large;
+  font-weight: 600;
 }
 
 .logo {

@@ -33,7 +33,7 @@ getPerritosRandom();
 
 async function getFichaPerrito() {
   try {
-    const res = await fetch(API_URL + "/v1/breeds");
+    const res = await fetch("/api/breeds");
     const data = await res.json();
     console.log(data);
 

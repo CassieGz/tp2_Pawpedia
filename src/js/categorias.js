@@ -22,11 +22,12 @@ async function getImageUrlById(imageId) {
 
 async function getAllRazasConImagen() {
   try {
-    const res = await fetch(API_URL + "/v1/breeds");
+    const res = await fetch("/api/breeds");
     if (!res.ok) throw new Error("Error al obtener razas");
     const data = await res.json();
 
     const promises = data.map(async (raza) => {
+      if(raza.image?.url) return raza;
       if (raza.reference_image_id) {
         const url = await getImageUrlById(raza.reference_image_id);
         return { ...raza, image: { url } };
@@ -35,7 +36,8 @@ async function getAllRazasConImagen() {
     });
 
     return Promise.all(promises);
-  } catch {
+  } catch (err) {
+    console.log(err);
     return [];
   }
 }
