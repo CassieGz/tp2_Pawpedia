@@ -34,6 +34,7 @@ npm install
 ```bash
 cp .env.example .env
 ```
+- En tu archivo .env copiado:
 ```bash
 DOG_API_KEY=tu_key_aca
 ```
