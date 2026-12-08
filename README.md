@@ -63,7 +63,7 @@ Hacé el deploy. Cada git push a main redeploya automáticamente.
 ├── index.html           # Perrito random + ficha técnica
 ├── categorias.html      # Explorador con buscador y filtros
 ├── vite.config.js       # Proxy de desarrollo
-├── .env.example         # Variables necesarias (sin valores)
+├── .env.example         # Variables necesarias (ejemplo sin api key)
 └── package.json
 ```
 # Autora:
